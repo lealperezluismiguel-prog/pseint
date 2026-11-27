@@ -1,0 +1,58 @@
+Algoritmo registraventas
+	
+// 1.Declarar variable
+
+definir producto como real
+definir respuesta como real
+definir resumen Como Caracter
+Definir precio como real
+definir totalVentas Como Real
+
+totalVentas <- 0
+resumen <- ""
+
+// paso 2 tomar de datos
+
+      Repetir
+		
+		Escribir "Nueva Venta "
+		
+		Escribir "Ingrese el nombre del producto: "
+		Leer nombreProducto
+		
+		Escribir "Ingrese el precio unitario ($): "
+		Leer precio
+		
+		Escribir  "Ingrese la cantidad vendida: "
+		Leer cantidad
+		ubtotal <- precio * cantidad
+		
+		subtotal <- precio * cantidad
+
+		
+		totalVentas <- totalVentas + subtotal
+		cantidadTotalProductos <- cantidadTotalProductos + cantidad
+		
+		
+		Escribir ">> Subtotal de (", nombreProducto, "): $", subtotal
+		
+		
+		
+		Escribir "¿Desea registrar otra venta? (si/no): "
+		Leer continuar
+	Hasta Que continuar == "No" o continuar == "no";
+
+	
+	//3 mostrar resultados
+	
+Escribir "      RESUMEN DE VENTAS       "
+Escribir resumen
+Escribir "Cantidad total de productos vendidos: ", cantidadTotalProductos
+Escribir "Monto total acumulado de las ventas: $", totalVentas
+Escribir "¡Gracias por su compra!";
+
+
+
+
+FinAlgoritmo
+

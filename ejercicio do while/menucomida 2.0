@@ -1,0 +1,43 @@
+Algoritmo menucomida2
+	
+	// 1.Declarar variable
+	
+Definir opcion Como Entero
+	Definir total como entero
+	definir precio Como Real
+	Definir continuar Como Caracter
+	
+	total <- 0
+	
+	// paso 2 tomar de datos
+	
+	Repetir
+		Escribir " MENÚ DE COMIDAS RÁPIDAS "
+		Escribir "1. Hamburguesa - $15000"
+		Escribir "2. Perro Caliente - $10000"
+		Escribir "3. Salchipapa - $12000"
+		Escribir "4. Gaseosa - $4000"
+		Escribir "Seleccione una opción (1-4):"
+		Leer opcion
+		
+		precio <- 0
+		Segun opcion Hacer
+			1: precio <- 15000
+			2: precio <- 10000
+			3: precio <- 12000
+			4: precio <- 4000
+			De Otro Modo:
+				Escribir "Opción no válida."
+		FinSegun
+		
+		total <- total + precio
+		
+		Escribir "¿Desea realizar otro pedido? (si/no):"
+		Leer continuar
+	Hasta Que continuar = "no" O continuar = "No"
+	
+	//paso 3 mostrar resultado
+	Escribir "El costo total de sus pedidos es: $", total
+	Escribir "¡Muchas gracias por su compra! ¡Vuelva pronto!"
+
+FinAlgoritmo
